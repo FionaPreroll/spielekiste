@@ -139,10 +139,18 @@ jobs:
           EXPECTED: ${{ vars.ANDROID_SIGNER_SHA256 }}
         run: |
           tools="$(ls -d "$ANDROID_HOME"/build-tools/* | sort -V | tail -n 1)"
-          got="$("$tools/apksigner" verify --print-certs "$APK_NAME" \
-            | sed -n 's/^Signer #1 certificate SHA-256 digest: //p')"
+          # The whole answer goes into the log (certificates are public), so that a format apksigner
+          # changed, or an APK that does not verify, shows here instead of an empty digest.
+          out="$("$tools/apksigner" verify --print-certs "$APK_NAME" 2>&1)" \
+            || { printf '%s\n' "$out"; echo "::error::The signed APK does not verify"; exit 1; }
+          printf '%s\n' "$out"
+          got="$(printf '%s\n' "$out" \
+            | sed -nE 's/^Signer[^:]*certificate SHA-256 digest: *([0-9a-fA-F]{64}).*$/\1/p' \
+            | head -n 1 | tr 'A-F' 'a-f')"
           echo "Signed with $got"
-          [ -n "$EXPECTED" ] || { echo "::error::Variable ANDROID_SIGNER_SHA256 missing in the environment android-release"; exit 1; }
+          [ -n "$got" ] || { echo "::error::No signing certificate found in apksigner's answer"; exit 1; }
+          # A variable of the environment, not a secret: a secret of that name is not read here.
+          [ -n "$EXPECTED" ] || { echo "::error::Variable ANDROID_SIGNER_SHA256 missing in the environment android-release (Settings, Environments, android-release, Environment variables)"; exit 1; }
           [ "$got" = "$EXPECTED" ] || { echo "::error::Expected $EXPECTED"; exit 1; }
           echo "sha256=$got" >> "$GITHUB_OUTPUT"
 
