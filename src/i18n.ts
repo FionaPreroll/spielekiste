@@ -997,6 +997,9 @@ const en = {
   updatePermission:
     'Allow the Spielekiste to install apps in the settings that have just opened, then come back: installing goes on by itself.',
   updateFailed: 'The download stopped. Try again: it goes on where it stopped.',
+  updateReinstall:
+    'Build {build} is signed with a new key, and Android installs it only after you uninstall this app: uninstall the Spielekiste, then download it anew from the download page. Its settings are lost.',
+  updateOpenRelease: 'Open the download page',
 }
 
 type Texts = Record<keyof typeof en, string>
@@ -2023,6 +2026,9 @@ const de: Texts = {
     'Erlaube der Spielekiste in den eben geöffneten Einstellungen, Apps zu installieren, und komm dann zurück: Die Installation geht von selbst weiter.',
   updateFailed:
     'Der Download hat aufgehört. Versuch es noch einmal: Er geht dort weiter, wo er aufhörte.',
+  updateReinstall:
+    'Build {build} ist mit einem neuen Schlüssel signiert, und Android installiert ihn erst, wenn du diese App deinstallierst: Deinstalliere die Spielekiste und lade sie dann von der Download-Seite neu herunter. Ihre Einstellungen gehen dabei verloren.',
+  updateOpenRelease: 'Download-Seite öffnen',
 }
 
 export type TextKey = keyof typeof en

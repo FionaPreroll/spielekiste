@@ -1,22 +1,32 @@
 import type { AppUpdates, Release } from '@fionapreroll/app-updates'
-import { askAboutUpdates, type DialogOptions, offerUpdate } from '@fionapreroll/app-updates/dialog'
+import {
+  askAboutUpdates,
+  type DialogOptions,
+  offerReinstall,
+  offerUpdate,
+} from '@fionapreroll/app-updates/dialog'
 import { currentLanguage, t } from '../i18n'
 import { settings, updateSettings } from '../storage'
-import { appUpdates, checkForUpdate, updateOnStart } from '../updates'
+import { APP_RELEASE, appUpdates, checkForUpdate, updateOnStart } from '../updates'
 import { h } from './dom'
 
 /**
  * The app's update dialogs, from @fionapreroll/app-updates, in the Spielekiste's words. Android's
- * back button presses a dialog's first button (see handleBack), which closes it.
+ * back button presses a dialog's first button (see handleBack), which closes it. A newer version
+ * signed with another key links the release page, to install the app anew.
  */
 function options(): DialogOptions {
-  return { language: currentLanguage() }
+  return { language: currentLanguage(), releasePage: APP_RELEASE }
 }
 
 /** At the app's start, with the library's dialogs: see `updateOnStart`. */
 export function offerUpdates(updates?: AppUpdates): Promise<void> {
   return updateOnStart(
-    { ask: () => askAboutUpdates(t, options()), offer: (release) => offer(release, updates) },
+    {
+      ask: () => askAboutUpdates(t, options()),
+      offer: (release) => offer(release, updates),
+      reinstall: (release) => offerReinstall(release, t, options()),
+    },
     updates,
   )
 }
@@ -47,6 +57,9 @@ export function appUpdateSettings(updates: AppUpdates = appUpdates()): HTMLEleme
       if (check.kind === 'newer') {
         status.textContent = ''
         offer(check.release, updates)
+      } else if (check.kind === 'reinstall') {
+        status.textContent = ''
+        offerReinstall(check.release, t, options())
       } else {
         status.textContent =
           check.kind === 'current'
