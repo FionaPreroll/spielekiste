@@ -1,0 +1,20 @@
+Games for everyone at one table: board games, card and dice games, party games and games of skill, on phones side by side, or together on one tablet.
+
+The phones connect directly to each other by QR code, over Wi-Fi, a hotspot one of them opens, or Bluetooth: no internet, no server, no accounts. One phone opens a table, the others sit down at it; up to eight phones can play, and whoever does not play watches and takes the next turn.
+
+<b>Games</b>
+<ul>
+<li>Tactics: Tic Tac Toe, Ultimate Tic Tac Toe, Four in a Row, Nine Men's Morris, Draughts, Dots and Boxes, Reversi, Chinese Checkers</li>
+<li>Luck and bluff: Ludo, Miau-Miau, Schwimmen, Sea Battle, Mäxchen, Werewolf</li>
+<li>Party: City, Country, River, Draw and Guess, Who Am I?</li>
+<li>Skill: Light Racers, Air Hockey, Snakes, Reaction, Colour Echo</li>
+</ul>
+
+Each game explains its rules a step at a time, with drawings. On one device, two to six players take turns or share a split screen.
+
+<b>Also</b>
+<ul>
+<li>English and German</li>
+<li>Colour themes, by default following the seasons</li>
+<li>No advertising, no tracking; updates only if you switch them on</li>
+</ul>

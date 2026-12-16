@@ -4,3 +4,8 @@ coverage
 test-results
 playwright-report
 *.local
+# Signing keys never go into the repository: the release key lives in the GitHub environment android-release.
+*.keystore
+*.jks
+*.p12
+*.pem

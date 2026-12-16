@@ -1,0 +1,20 @@
+Spiele für alle an einem Tisch: Brettspiele, Karten- und Würfelspiele, Partyspiele und Geschicklichkeitsspiele, auf Handys nebeneinander oder gemeinsam an einem Tablet.
+
+Die Handys verbinden sich per QR-Code direkt miteinander, über WLAN, einen Hotspot, den eines von ihnen öffnet, oder Bluetooth: ohne Internet, ohne Server, ohne Konten. Ein Handy eröffnet einen Tisch, die anderen setzen sich dazu; bis zu acht Handys spielen mit, und wer gerade nicht spielt, schaut zu und ist als Nächstes dran.
+
+<b>Spiele</b>
+<ul>
+<li>Taktik: Tic Tac Toe, Ultimate Tic Tac Toe, Vier in einer Reihe, Mühle, Dame, Käsekästchen, Reversi, Sternhalma</li>
+<li>Glück und Bluff: Ludo, Miau-Miau, Schwimmen, Schiffe versenken, Mäxchen, Werwolf</li>
+<li>Party: Stadt, Land, Fluss, Montagsmaler, Wer bin ich?</li>
+<li>Geschick: Lichtrenner, Airhockey, Schlangen, Reaktion, Farbecho</li>
+</ul>
+
+Jedes Spiel erklärt seine Regeln Schritt für Schritt, mit Zeichnungen. Auf einem Gerät spielen zwei bis sechs abwechselnd oder auf geteiltem Bildschirm.
+
+<b>Außerdem</b>
+<ul>
+<li>Deutsch und Englisch</li>
+<li>Farbthemen, ohne Einstellung passend zur Jahreszeit</li>
+<li>Keine Werbung, kein Tracking; Updates nur, wenn du sie einschaltest</li>
+</ul>

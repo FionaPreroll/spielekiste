@@ -54,7 +54,15 @@ GitHub runs no other workflows on a pull request a workflow opened, so CI does n
 
 ## The Android app
 
-The APK is built by CI (`.github/workflows/android.yml`). Locally, with the Android SDK: `pnpm android:sync`, then build in `android/` with `./gradlew assembleDebug`. The update plugin's Java and its tests live with the library; here, `src/ui/updates.test.ts` plays the Spielekiste's dialogs in happy-dom against the library's `FakeUpdater`.
+The APK is built by CI. Locally, with the Android SDK: `pnpm android:sync`, then build in `android/` with `./gradlew assembleDebug`; that build is signed with the computer's own debug key, so it installs only where the app from the release is not installed. The update plugin's Java and its tests live with the library; here, `src/ui/updates.test.ts` plays the Spielekiste's dialogs in happy-dom against the library's `FakeUpdater`.
+
+Releases follow the [release standard](https://github.com/FionaPreroll/fdroid/blob/main/docs/app-release-standard.md) of the F-Droid repo `FionaPreroll/fdroid`, with its workflow template:
+
+- **No key in the repository or in Gradle.** The release build type has no `signingConfig`: `./gradlew assembleRelease` writes an unsigned APK. Keystores are in `.gitignore`.
+- **`android-release.yml`** runs on pushes to `main` (and by hand), never on pull requests. Its `build` job builds the unsigned APK and never sees the key. Its `release` job runs in the GitHub environment `android-release`, which only `main` may deploy to and which alone holds the key (secrets `ANDROID_KEYSTORE_BASE64`, `ANDROID_KEYSTORE_PASSWORD`, `ANDROID_KEY_ALIAS`, optionally `FDROID_DISPATCH_TOKEN`) and the certificate's fingerprint (variable `ANDROID_SIGNER_SHA256`). It checks out nothing: it signs with `apksigner`, refuses an APK whose certificate is not that fingerprint, and replaces the APK and its `version.json` in the release _Spielekiste for Android_ (tag `android-latest`), unless main has moved on or a newer build is out already. Never give it a `pull_request` trigger, and never reach the environment with `pull_request_target` or `workflow_run`.
+- **The build number**, the APK's `versionCode`, is that workflow's run number plus 100 (`BUILD_OFFSET`), so that it stays above the builds `android.yml` made before; it must grow with every release.
+- **`android.yml`** builds pull requests: the release build, unsigned, to see that it builds, and a debug build to try out, as the run's artifact.
+- **The F-Droid repo** takes the APK from the release and the store texts and pictures from `fastlane/metadata/android/` (title, short and full description in `en-US` and `de-DE`; the icon and phone screenshots, copied from `docs/screenshots/`, in `en-US` only, which F-Droid shows for German too).
 
 ## The icon
 
@@ -72,12 +80,13 @@ The icon, an open games box with a card, a draughts piece and a pawn, is drawn i
 
 ## Workflows
 
-| Workflow          | Runs on                            | Does                                                                                                                                 |
-| ----------------- | ---------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------ |
-| `ci.yml`          | Pull requests and pushes to `main` | Type check, Biome, unit tests, build, browser tests; coverage of the unit and browser tests to Codecov                               |
-| `deploy.yml`      | Pushes to `main`, by hand          | Publishes the website on GitHub Pages                                                                                                |
-| `android.yml`     | Pull requests and pushes to `main` | Builds the APK; from `main`, replaces the APK and its `version.json` in the release _Spielekiste for Android_ (tag `android-latest`) |
-| `screenshots.yml` | By hand                            | Takes the README's screenshots anew and opens a pull request against `main` with those that changed                                  |
+| Workflow              | Runs on                            | Does                                                                                                                                                                                                  |
+| --------------------- | ---------------------------------- | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| `ci.yml`              | Pull requests and pushes to `main` | Type check, Biome, unit tests, build, browser tests; coverage of the unit and browser tests to Codecov                                                                                                |
+| `deploy.yml`          | Pushes to `main`, by hand          | Publishes the website on GitHub Pages                                                                                                                                                                 |
+| `android.yml`         | Pull requests, by hand             | Builds the release APK unsigned, and a debug APK to try out                                                                                                                                           |
+| `android-release.yml` | Pushes to `main`, by hand          | Builds the APK unsigned, signs it in the environment `android-release`, checks its certificate and replaces it and its `version.json` in the release _Spielekiste for Android_ (tag `android-latest`) |
+| `screenshots.yml`     | By hand                            | Takes the README's screenshots anew and opens a pull request against `main` with those that changed                                                                                                   |
 
 ## Branches and pull requests
 
