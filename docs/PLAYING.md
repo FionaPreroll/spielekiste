@@ -4,7 +4,7 @@ How to play the Spielekiste, in more detail than the README: pairing phones, pla
 
 ## At a table of phones
 
-Play in the browser at **[fionapreroll.github.io/vibe-mugames](https://fionapreroll.github.io/vibe-mugames/)**, or in the [Android app](#android-app). One phone opens a table; everyone else sits down at it:
+Play in the browser at **[fionapreroll.github.io/spielekiste](https://fionapreroll.github.io/spielekiste/)**, or in the [Android app](#android-app). One phone opens a table; everyone else sits down at it:
 
 1. **Open a table** on the first phone, then **Add player**: it shows a QR code. In the app, both phones can connect by Bluetooth instead ([below](#by-bluetooth-in-the-app)).
 2. On the new player's phone, **Join a table** and scan that code. The phone then shows a code of its own, which the first phone scans.
@@ -43,7 +43,7 @@ At the bottom of the start screen, shows the version, build and date, the contac
 
 ## Privacy
 
-No accounts, no server, no advertising, no tracking. The policy is [`PRIVACY.md`](../PRIVACY.md), in German [`PRIVACY.de.md`](../PRIVACY.de.md); the Spielekiste shows it in the player's language, and every build puts both on one page of its own, [`privacy.html`](https://fionapreroll.github.io/vibe-mugames/privacy.html), the address for an app store.
+No accounts, no server, no advertising, no tracking. The policy is [`PRIVACY.md`](../PRIVACY.md), in German [`PRIVACY.de.md`](../PRIVACY.de.md); the Spielekiste shows it in the player's language, and every build puts both on one page of its own, [`privacy.html`](https://fionapreroll.github.io/spielekiste/privacy.html), the address for an app store.
 
 A change to what the Spielekiste keeps, shows other phones, sends anywhere or asks permission for changes both files, with the same sections (`src/privacy.test.ts` checks that), and the changelog says so.
 
@@ -53,7 +53,7 @@ In Chrome, on Android or a computer, _Install app_ or _Add to home screen_ puts 
 
 ## Android app
 
-Download [`spielekiste.apk`](https://github.com/FionaPreroll/vibe-mugames/releases/latest/download/spielekiste.apk) from the release _Spielekiste for Android_ and open it on the phone; Android asks once to allow installing apps from that source. The website links there too, on its start screen and in the settings. A newer APK installs over the older one and keeps the settings. These are release builds, signed with the Spielekiste's own key.
+Download [`spielekiste.apk`](https://github.com/FionaPreroll/spielekiste/releases/latest/download/spielekiste.apk) from the release _Spielekiste for Android_ and open it on the phone; Android asks once to allow installing apps from that source. The website links there too, on its start screen and in the settings. A newer APK installs over the older one and keeps the settings. These are release builds, signed with the Spielekiste's own key.
 
 ## Updates
 

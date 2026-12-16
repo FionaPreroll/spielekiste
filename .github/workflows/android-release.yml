@@ -172,7 +172,7 @@ jobs:
           echo "build=$build" >> "$GITHUB_OUTPUT"
 
       # A rolling release: always the newest build of main at the same URL, which the app's
-      # updates read: https://github.com/FionaPreroll/vibe-mugames/releases/latest/download/
+      # updates read: https://github.com/FionaPreroll/spielekiste/releases/latest/download/
       - name: Publish
         if: steps.current.outputs.publish == 'true'
         env:

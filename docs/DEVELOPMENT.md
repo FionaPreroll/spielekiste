@@ -29,7 +29,7 @@ Attacks on the connection itself, over Wi-Fi and Bluetooth, are fuzzed in the li
 
 ## Coverage
 
-Coverage comes from two kinds of tests, which CI uploads to [Codecov](https://codecov.io/gh/FionaPreroll/vibe-mugames) separately, each with its flag, and Codecov puts together:
+Coverage comes from two kinds of tests, which CI uploads to [Codecov](https://codecov.io/gh/FionaPreroll/spielekiste) separately, each with its flag, and Codecov puts together:
 
 | Flag   | Tests                                             | Measures                                                                                                 | Locally                                             |
 | ------ | ------------------------------------------------- | -------------------------------------------------------------------------------------------------------- | --------------------------------------------------- |

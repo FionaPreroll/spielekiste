@@ -7,8 +7,8 @@ import { h, show } from './dom'
 import { blockNode, inlineNode, link } from './markdownView'
 import { privacyScreen } from './privacy'
 
-export const REPOSITORY = 'https://github.com/FionaPreroll/vibe-mugames'
-export const WEBSITE = 'https://fionapreroll.github.io/vibe-mugames/'
+export const REPOSITORY = 'https://github.com/FionaPreroll/spielekiste'
+export const WEBSITE = 'https://fionapreroll.github.io/spielekiste/'
 /** Where players write to, about the Spielekiste; the privacy policy names it too. */
 export const CONTACT = 'fipreroll+app@gmail.com'
 

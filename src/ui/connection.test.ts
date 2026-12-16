@@ -120,7 +120,7 @@ describe('the debug report in the settings', () => {
     const report = $<HTMLTextAreaElement>('textarea.report', modal).value
     expect(report).toContain('## Spielekiste debug report')
     expect($<HTMLAnchorElement>('a.button.primary', modal).href).toMatch(
-      /^https:\/\/github\.com\/FionaPreroll\/vibe-mugames\/issues\/new\?title=Debug%20report&body=/,
+      /^https:\/\/github\.com\/FionaPreroll\/spielekiste\/issues\/new\?title=Debug%20report&body=/,
     )
     expect($<HTMLAnchorElement>('a.button:not(.primary)', modal).download).toMatch(
       /^spielekiste-report-.*\.md$/,

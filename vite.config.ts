@@ -44,7 +44,7 @@ export default defineConfig(({ mode }) => {
   const build = buildInfo()
   return {
     define: { __BUILD__: JSON.stringify(build) },
-    // Relative asset URLs, so the build runs under any path, such as GitHub Pages' /vibe-mugames/.
+    // Relative asset URLs, so the build runs under any path, such as GitHub Pages' /spielekiste/.
     base: './',
     // Source maps only for measuring coverage in the browser tests (COVERAGE, see tests/e2e/coverage.ts).
     build: { sourcemap: Boolean(process.env.COVERAGE) },

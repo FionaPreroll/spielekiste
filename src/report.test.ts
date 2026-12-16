@@ -103,7 +103,7 @@ describe('the debug report', () => {
 describe('the link to a new issue', () => {
   it('carries a short report, and asks to paste a long one', () => {
     expect(issueLink('short', 'paste it')).toBe(
-      'https://github.com/FionaPreroll/vibe-mugames/issues/new?title=Debug%20report&body=short',
+      'https://github.com/FionaPreroll/spielekiste/issues/new?title=Debug%20report&body=short',
     )
     expect(issueLink('x'.repeat(8000), 'paste it')).toMatch(/body=paste%20it$/)
   })

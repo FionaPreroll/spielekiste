@@ -73,4 +73,4 @@ Data protection law, such as the GDPR, gives you rights over your data: to know 
 
 ## Changes
 
-A new version of this policy comes with the Spielekiste, and the changelog in _About the Spielekiste_ says so. This policy is also at [fionapreroll.github.io/vibe-mugames/privacy.html](https://fionapreroll.github.io/vibe-mugames/privacy.html).
+A new version of this policy comes with the Spielekiste, and the changelog in _About the Spielekiste_ says so. This policy is also at [fionapreroll.github.io/spielekiste/privacy.html](https://fionapreroll.github.io/spielekiste/privacy.html).

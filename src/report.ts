@@ -155,7 +155,7 @@ export async function reportSources(): Promise<ReportSources> {
 }
 
 /** Where players report problems. */
-export const ISSUES = 'https://github.com/FionaPreroll/vibe-mugames/issues/new'
+export const ISSUES = 'https://github.com/FionaPreroll/spielekiste/issues/new'
 
 /** A link that opens a new GitHub issue with the report, as far as a link can carry it. */
 export function issueLink(report: string, placeholder: string): string {

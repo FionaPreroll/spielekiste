@@ -14,7 +14,7 @@ const config: CapacitorConfig = {
   },
   plugins: {
     // The only releases the app's updates read and download from (@fionapreroll/app-updates).
-    AppUpdater: { releases: 'https://github.com/FionaPreroll/vibe-mugames/releases/' },
+    AppUpdater: { releases: 'https://github.com/FionaPreroll/spielekiste/releases/' },
   },
 }
 

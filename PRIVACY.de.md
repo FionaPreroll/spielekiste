@@ -73,4 +73,4 @@ Das Datenschutzrecht, etwa die DSGVO, gibt dir Rechte an deinen Daten: zu erfahr
 
 ## Änderungen
 
-Eine neue Fassung dieser Erklärung kommt mit der Spielekiste, und der Changelog unter _Über die Spielekiste_ sagt es. Diese Erklärung steht auch unter [fionapreroll.github.io/vibe-mugames/privacy.html](https://fionapreroll.github.io/vibe-mugames/privacy.html#de).
+Eine neue Fassung dieser Erklärung kommt mit der Spielekiste, und der Changelog unter _Über die Spielekiste_ sagt es. Diese Erklärung steht auch unter [fionapreroll.github.io/spielekiste/privacy.html](https://fionapreroll.github.io/spielekiste/privacy.html#de).

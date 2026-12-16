@@ -89,7 +89,7 @@ test('the settings make a debug report, to read before sending it', async ({ bro
   await expect(modal.locator('textarea.report')).toHaveValue(/- Running as: website in a browser/)
   await expect(modal.getByRole('link', { name: 'Report on GitHub' })).toHaveAttribute(
     'href',
-    /^https:\/\/github\.com\/FionaPreroll\/vibe-mugames\/issues\/new\?/,
+    /^https:\/\/github\.com\/FionaPreroll\/spielekiste\/issues\/new\?/,
   )
   await expect(modal.getByRole('link', { name: 'Download' })).toHaveAttribute(
     'download',

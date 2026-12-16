@@ -42,7 +42,7 @@ All changes players can notice are listed here. The format follows [Keep a Chang
 - Rules for every game, with drawings: the **?** on each game in the chooser, or **Rules** beside the game's name while it is played, explains the game a step at a time, in English and German. Players can read them while the host chooses a game.
 - The game chooser shows a small picture of each game's board.
 - **About the Spielekiste,** at the bottom of the start screen: the version and build with its date, the contact address, the source code, what changed from version to version, and the open-source libraries inside with their licenses.
-- A privacy policy, in English and German, under _About the Spielekiste_ and on the website at [fionapreroll.github.io/vibe-mugames/privacy.html](https://fionapreroll.github.io/vibe-mugames/privacy.html): no accounts, no server, no advertising and no tracking, and what stays on your device and what other phones see.
+- A privacy policy, in English and German, under _About the Spielekiste_ and on the website at [fionapreroll.github.io/spielekiste/privacy.html](https://fionapreroll.github.io/spielekiste/privacy.html): no accounts, no server, no advertising and no tracking, and what stays on your device and what other phones see.
 - Bluetooth in the Android app: when joining a table or adding a player, choose QR code or Bluetooth. Over Bluetooth, no Wi-Fi is needed: the host's table is visible to phones nearby, the player taps it, and the host lets them in after comparing the code both phones show. One table can mix both.
 - _Smooth out the network_ in the settings, for Air Hockey: the puck and the other mallet glide on at an even pace, however unevenly the host's word arrives. On at first: switch it off to see each state as it comes.
 - The connection at a glance: at a table with other phones, the top line shows a small graph of the last half minute's ping and its newest value, green, yellow or red; on the host's phone, the worst of the players'. Tapping it opens _Connection details_: a graph of the last minute, and for each connection its ping, the pings lost, stalls, messages and data each way, and how it is carried: Wi-Fi or Bluetooth, the addresses and protocols on both ends, the round trip, packets, bytes, encryption and channels. Addresses stay hidden until you tap _Show addresses_.
@@ -68,6 +68,7 @@ All changes players can notice are listed here. The format follows [Keep a Chang
 
 ### Changed
 
+- The website moved to [fionapreroll.github.io/spielekiste](https://fionapreroll.github.io/spielekiste/), and the code and the Android app's releases to [github.com/FionaPreroll/spielekiste](https://github.com/FionaPreroll/spielekiste). A website installed from the old address has to be installed anew from the new one.
 - The connection details and the debug report say whether a Bluetooth table is still on Bluetooth, or Nearby moved it up to Wi-Fi by itself, and how much it carries. The debug report also says how many messages the Bluetooth plugin dropped.
 - _Smooth out the network_ is on now, also on phones where it was off: it makes Air Hockey over Bluetooth or a busy Wi-Fi feel far less jerky. It can still be switched off in the settings.
 - Over Bluetooth, players of Air Hockey and Light Racers get every state of the game, 30 a second instead of 15, so the puck and the other players show sooner and closer to where they are.
@@ -93,4 +94,4 @@ All changes players can notice are listed here. The format follows [Keep a Chang
 - Pairing by copied text codes works even when sending a code over takes minutes: the joining phone now waits up to 10 minutes for the host, instead of giving up after 30 seconds.
 - Pairing says what is going on at every step: that a code was read, that the joining phone waits for the host, and why a connection failed, with **Try again** on both phones. **Copy** always says whether it worked, and a wrong code pasted earlier no longer leaves its message behind.
 
-[Unreleased]: https://github.com/FionaPreroll/vibe-mugames/commits/main
+[Unreleased]: https://github.com/FionaPreroll/spielekiste/commits/main

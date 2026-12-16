@@ -41,7 +41,7 @@ test('the website leads to the Android app', async ({ page }) => {
   const link = page.getByRole('link', { name: 'Get the Spielekiste as an Android app' })
   await expect(link).toHaveAttribute(
     'href',
-    'https://github.com/FionaPreroll/vibe-mugames/releases/tag/android-latest',
+    'https://github.com/FionaPreroll/spielekiste/releases/tag/android-latest',
   )
   await page.getByRole('button', { name: 'Settings' }).click()
   await expect(page.locator('.settings .app-link a')).toBeVisible()
