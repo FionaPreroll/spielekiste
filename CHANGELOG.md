@@ -64,6 +64,7 @@ All changes players can notice are listed here. The format follows [Keep a Chang
 - Reaction (_Reaktion_), in real time, for two to six: everyone waits until the field lights up, then taps it as fast as they can, and whoever is fastest scores. Tapping before the signal is too early and scores nothing. Each phone measures its own player's time, from the moment it shows the signal, so a slow connection costs nobody a point. The first to five points wins, if nobody else has as many.
 - Colour Echo (_Farbecho_), a memory game in real time, for two to six: a pad of four colours lights up a row, then everyone taps it back on their own pad, all at once. A wrong colour, or five seconds without a tap, puts a player out; everyone still in gets the same row again, one colour longer and a little faster. The last one in wins once they have tapped their row back; if the last ones go out in the same row, whoever got further in it wins.
 - Snakes, Reaction and Colour Echo on one device: on one screen, each player steers with their own keys (W A S D, the arrow keys, I J K L, the number pad) and, in Reaction and Colour Echo, has a button or a pad of their own; on a split screen, each part has its own field.
+- In the app, an update that Android cannot install over the app, as it is signed with another key, is no longer downloaded only to fail in Android's installer: the app says how to install it anew and links the download page.
 
 ### Changed
 

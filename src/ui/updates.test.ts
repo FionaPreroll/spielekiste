@@ -9,7 +9,7 @@ const { FakeUpdater } = await import('@fionapreroll/app-updates/testing')
 const { handleBack } = await import('./dom')
 const { setLanguage } = await import('../i18n')
 const { settings } = await import('../storage')
-const { RELEASE } = await import('../updates')
+const { APP_RELEASE, RELEASE } = await import('../updates')
 const { appUpdateSettings, offer, offerUpdates } = await import('./updates')
 
 /**
@@ -18,7 +18,7 @@ const { appUpdateSettings, offer, offerUpdates } = await import('./updates')
  * settings' switch and "look now".
  */
 
-const release = { build: 9, commit: 'abc1234', size: 20_000_000 }
+const release = { build: 9, commit: 'abc1234', size: 20_000_000, signer: null }
 const dialog = () => document.querySelector<HTMLElement>('.modal')
 const settle = () => vi.advanceTimersByTimeAsync(0)
 function button(name: string): HTMLButtonElement {
@@ -116,5 +116,17 @@ describe('the settings’ app updates', () => {
     // A newer one is offered, whatever the switch says.
     expect(await look(section())).toBe('')
     expect(dialog()?.textContent).toContain('build 7')
+  })
+
+  it('tells to install anew a newer version signed with a new key, linking the download page', async () => {
+    const signed = (fake: InstanceType<typeof FakeUpdater>) => {
+      fake.installedSigner = 'a'.repeat(64)
+      fake.release = `{"build":7,"commit":"0123abc","signer":"${'b'.repeat(64)}"}`
+    }
+    expect(await look(section(signed))).toBe('')
+    expect(dialog()?.textContent).toContain('Build 7 is signed with a new key')
+    const link = dialog()?.querySelector<HTMLAnchorElement>('a.button')
+    expect(link?.href).toBe(APP_RELEASE)
+    expect(link?.textContent).toBe('Open the download page')
   })
 })

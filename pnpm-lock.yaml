@@ -176,8 +176,8 @@ importers:
         specifier: ^8.6.0
         version: 8.6.0
       '@fionapreroll/app-updates':
-        specifier: https://github.com/FionaPreroll/vibe-p2pgame/releases/download/app-updates-v0.1.0/fionapreroll-app-updates-0.1.0.tgz
-        version: https://github.com/FionaPreroll/vibe-p2pgame/releases/download/app-updates-v0.1.0/fionapreroll-app-updates-0.1.0.tgz(@capacitor/core@8.6.0)
+        specifier: https://github.com/FionaPreroll/vibe-p2pgame/releases/download/app-updates-v0.2.0/fionapreroll-app-updates-0.2.0.tgz
+        version: https://github.com/FionaPreroll/vibe-p2pgame/releases/download/app-updates-v0.2.0/fionapreroll-app-updates-0.2.0.tgz(@capacitor/core@8.6.0)
       '@fionapreroll/p2p':
         specifier: https://github.com/FionaPreroll/vibe-p2pgame/releases/download/p2p-v0.6.2/fionapreroll-p2p-0.6.2.tgz
         version: https://github.com/FionaPreroll/vibe-p2pgame/releases/download/p2p-v0.6.2/fionapreroll-p2p-0.6.2.tgz
@@ -332,9 +332,9 @@ packages:
   '@capacitor/core@8.6.0':
     resolution: {integrity: sha512-9F2zzuGYTJu+wqmQSEmqnFBfGrhC/njjMCfmxbvg9mq8xJT4wNh5pxbMFZxvW/yDhYJWPEBFQxeqzfo1gKrvxg==}
 
-  '@fionapreroll/app-updates@https://github.com/FionaPreroll/vibe-p2pgame/releases/download/app-updates-v0.1.0/fionapreroll-app-updates-0.1.0.tgz':
-    resolution: {integrity: sha512-VKsBIcH0ifTbVPTwMS4RbK+t+frVY3Tveg8bN+bAQlI35s2q3Q8pXweQgpkhce50WFMl1EdAHl7QWH/lH7kyXQ==, tarball: https://github.com/FionaPreroll/vibe-p2pgame/releases/download/app-updates-v0.1.0/fionapreroll-app-updates-0.1.0.tgz}
-    version: 0.1.0
+  '@fionapreroll/app-updates@https://github.com/FionaPreroll/vibe-p2pgame/releases/download/app-updates-v0.2.0/fionapreroll-app-updates-0.2.0.tgz':
+    resolution: {integrity: sha512-X61Fx213iSXRkRi1FJOIFki+5cumVM7uD+pLqECFLoLN3V5vzsKHlThfVZwWV4k3GGVl6S2CghYuwPKoAiK38g==, tarball: https://github.com/FionaPreroll/vibe-p2pgame/releases/download/app-updates-v0.2.0/fionapreroll-app-updates-0.2.0.tgz}
+    version: 0.2.0
     peerDependencies:
       '@capacitor/core': '>=8.0.0'
 
@@ -1558,7 +1558,7 @@ snapshots:
     dependencies:
       tslib: 2.9.1
 
-  '@fionapreroll/app-updates@https://github.com/FionaPreroll/vibe-p2pgame/releases/download/app-updates-v0.1.0/fionapreroll-app-updates-0.1.0.tgz(@capacitor/core@8.6.0)':
+  '@fionapreroll/app-updates@https://github.com/FionaPreroll/vibe-p2pgame/releases/download/app-updates-v0.2.0/fionapreroll-app-updates-0.2.0.tgz(@capacitor/core@8.6.0)':
     dependencies:
       '@capacitor/core': 8.6.0
 

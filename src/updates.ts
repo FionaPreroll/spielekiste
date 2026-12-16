@@ -15,6 +15,10 @@ import { settings, updateSettings } from './storage'
  * src/webUpdates.ts).
  */
 
+/** Where the newest build of the Android app is, with how to install it. */
+export const APP_RELEASE =
+  'https://github.com/FionaPreroll/vibe-mugames/releases/tag/android-latest'
+
 /** The newest release's files: `version.json` and `spielekiste.apk`. */
 export const RELEASE = 'https://github.com/FionaPreroll/vibe-mugames/releases/latest/download/'
 

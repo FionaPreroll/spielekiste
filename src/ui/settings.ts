@@ -2,6 +2,7 @@ import { t } from '../i18n'
 import { isApp } from '../native'
 import { loadNewer } from '../offline'
 import { settings, updateSettings } from '../storage'
+import { APP_RELEASE } from '../updates'
 import { lookForWebUpdate } from '../webUpdates'
 import { h, show } from './dom'
 import { reportDialog } from './report'
@@ -9,9 +10,7 @@ import { themeSettings } from './theme'
 import { appUpdateSettings } from './updates'
 import { foundNewer, setWebUpdates } from './webUpdates'
 
-/** Where the newest build of the Android app is, with how to install it. */
-export const APP_RELEASE =
-  'https://github.com/FionaPreroll/vibe-mugames/releases/tag/android-latest'
+export { APP_RELEASE }
 
 /**
  * The settings: the colour theme, a buzz on the player's turn, how air hockey shows the rink and the network, and the updates. In the app, the
